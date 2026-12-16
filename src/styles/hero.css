@@ -276,9 +276,19 @@
   box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8);
   animation: orbitCounter var(--spin) linear infinite;
 }
-.orbit-chip svg {
-  font-size: 1.05rem;
-  color: var(--red);
+.orbit-chip img {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  object-fit: contain;
+  user-select: none;
+}
+/* logos that are black or too dark for the dark chip */
+.orbit-chip img.is-mono {
+  filter: brightness(0) invert(1);
+}
+.orbit-chip img.is-bright {
+  filter: brightness(1.7) saturate(1.2);
 }
 .hero__visual:hover .hero__orbit,
 .hero__visual:hover .orbit-chip {

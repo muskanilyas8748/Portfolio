@@ -1,20 +1,20 @@
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { FaArrowRight, FaBriefcase, FaReact, FaNodeJs } from "react-icons/fa";
-import { SiExpress, SiFlutter, SiPhp, SiDotnet } from "react-icons/si";
+import { FaArrowRight, FaBriefcase } from "react-icons/fa";
 import { personal } from "../../data/portfolioData";
+import { getLogo } from "../../utils/icons";
 import { fadeUp, stagger } from "../../utils/motion";
 import Button from "../ui/Button";
 import heroImg from "../../assets/images/hero.png";
 import "../../styles/hero.css";
 
-// skills that orbit behind the image
+// skills that orbit behind the image (icon keys map to the real brand logos in utils/icons.js)
 const skills = [
-  { name: "React", Icon: FaReact },
-  { name: "Node.js", Icon: FaNodeJs },
-  { name: "Express", Icon: SiExpress },
-  { name: "Flutter", Icon: SiFlutter },
-  { name: "PHP", Icon: SiPhp },
-  { name: "ASP.NET Core", Icon: SiDotnet },
+  { name: "React", icon: "react" },
+  { name: "Node.js", icon: "node" },
+  { name: "Express", icon: "express" },
+  { name: "Flutter", icon: "flutter" },
+  { name: "PHP", icon: "php" },
+  { name: "ASP.NET Core", icon: "dotnet" },
 ];
 
 // how I work: a short process strip (kept separate from the Skills section on purpose)
@@ -97,16 +97,26 @@ export default function Hero() {
 
           {/* skills orbit behind the image, so she passes in front of them */}
           <div className="hero__orbit" aria-hidden="true">
-            {skills.map(({ name, Icon }, i) => (
-              <div className="orbit-item" style={{ "--a": `${(360 / skills.length) * i}deg` }} key={name}>
-                <div className="orbit-center">
-                  <div className="orbit-chip">
-                    <Icon />
-                    <span>{name}</span>
+            {skills.map(({ name, icon }, i) => {
+              const logo = getLogo(icon);
+              return (
+                <div className="orbit-item" style={{ "--a": `${(360 / skills.length) * i}deg` }} key={name}>
+                  <div className="orbit-center">
+                    <div className="orbit-chip">
+                      <img
+                        src={logo.src}
+                        alt=""
+                        width="20"
+                        height="20"
+                        draggable="false"
+                        className={logo.tone ? `is-${logo.tone}` : undefined}
+                      />
+                      <span>{name}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="hero__code" aria-hidden="true">
