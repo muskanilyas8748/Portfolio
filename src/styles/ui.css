@@ -1,0 +1,132 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-family: var(--font-link);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: transform var(--transition), background var(--transition),
+    border-color var(--transition), box-shadow var(--transition);
+}
+.btn__icon {
+  display: inline-flex;
+  transition: transform var(--transition);
+}
+.btn:hover .btn__icon {
+  transform: translateX(4px);
+}
+.btn--primary {
+  background: var(--red);
+  color: #fff;
+  box-shadow: 0 12px 32px -12px var(--red-glow);
+}
+.btn--primary:hover {
+  background: var(--red-bright);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px -12px rgba(225, 29, 46, 0.6);
+}
+.btn--ghost {
+  border: 1px solid var(--border-strong);
+  color: var(--silver-light);
+  background: rgba(255, 255, 255, 0.02);
+}
+.btn--ghost:hover {
+  border-color: var(--red);
+  transform: translateY(-2px);
+}
+
+/* ---------- Social buttons ---------- */
+.socials {
+  display: flex;
+  gap: 12px;
+}
+.social-btn {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--silver);
+  background: rgba(255, 255, 255, 0.02);
+  transition: color var(--transition), border-color var(--transition),
+    transform var(--transition), background var(--transition);
+}
+.social-btn:hover {
+  color: #fff;
+  border-color: var(--red);
+  background: rgba(225, 29, 46, 0.12);
+  transform: translateY(-3px);
+}
+
+/* ---------- Section heading ---------- */
+.sh {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.sh--center {
+  align-items: center;
+  text-align: center;
+}
+.sh__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-link);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.sh__eyebrow::before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: var(--red);
+}
+.sh__title {
+  font-size: clamp(2rem, 4.6vw, 3.4rem);
+  letter-spacing: -0.02em;
+  max-width: 760px;
+}
+.sh__desc {
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* ---------- Cards and chips ---------- */
+.card {
+  background: rgba(10, 10, 10, 0.72);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition), transform var(--transition),
+    box-shadow var(--transition);
+}
+.card:hover {
+  border-color: rgba(225, 29, 46, 0.5);
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px -28px rgba(225, 29, 46, 0.45);
+}
+
+.chip {
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-family: var(--font-link);
+  font-size: 0.75rem;
+  color: var(--silver);
+  background: rgba(255, 255, 255, 0.02);
+  transition: border-color var(--transition), color var(--transition);
+}
+.chip:hover {
+  border-color: var(--red);
+  color: #fff;
+}

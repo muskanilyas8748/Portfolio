@@ -1,0 +1,36 @@
+:root {
+  /* Colors */
+  --bg: #000000;
+  --bg-soft: #050505;
+  --surface: #0b0b0b;
+  --surface-2: #111111;
+
+  --red: #e11d2e;
+  --red-bright: #ff2d3f;
+  --red-deep: #7a0a14;
+  --red-glow: rgba(225, 29, 46, 0.35);
+
+  --silver: #c0c0c0;
+  --silver-light: #e8e8ec;
+  --muted: #8a8a8a;
+
+  --border: rgba(192, 192, 192, 0.14);
+  --border-strong: rgba(192, 192, 192, 0.28);
+
+  /* Fonts */
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-link: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(24px, 4vw, 68px); /* left/right page spacing */
+  --nav-height: 72px;
+  --subnav-height: 40px;
+  --radius: 16px;
+  --radius-sm: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 0.35s var(--ease);
+}

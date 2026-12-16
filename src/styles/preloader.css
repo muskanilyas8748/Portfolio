@@ -1,0 +1,153 @@
+.preloader {
+  --pre-red: var(--red, #e11d2e);
+  --pre-silver: var(--silver, #c0c0c0);
+  --pre-dim: var(--muted, #8a8a8a);
+
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  color: var(--pre-silver);
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.9s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.preloader.go {
+  opacity: 1;
+}
+.preloader.out {
+  opacity: 0;
+  transform: translateY(-8%);
+  transition: opacity 0.7s ease, transform 0.9s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.preloader__glow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 110vmin;
+  height: 110vmin;
+  margin: -55vmin 0 0 -55vmin;
+  background: radial-gradient(
+    circle,
+    rgba(225, 29, 46, 0.2) 0,
+    rgba(225, 29, 46, 0.05) 40%,
+    rgba(225, 29, 46, 0) 68%
+  );
+  animation: preBreathe 5s ease-in-out infinite;
+}
+@keyframes preBreathe {
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+}
+
+.preloader__stack {
+  position: relative;
+  z-index: 1;
+  width: max-content;
+  max-width: 90vw;
+  text-align: center;
+}
+
+.preloader__name {
+  margin: 0 0 16px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 12vmin, 6rem);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: inherit;
+}
+
+.preloader__nm {
+  position: relative;
+  display: block;
+  margin-right: -0.02em;
+}
+.preloader__base {
+  display: block;
+  color: rgba(192, 192, 192, 0.14);
+}
+.preloader__top {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #fff;
+  --p: 0%;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--p) - 6%), transparent var(--p));
+  mask-image: linear-gradient(90deg, #000 calc(var(--p) - 6%), transparent var(--p));
+}
+
+.preloader__dot {
+  display: block;
+  width: 0.16em;
+  height: 0.16em;
+  margin: 0 0 0.06em 0.02em;
+  background: rgba(192, 192, 192, 0.14);
+  transition: background 0.5s, box-shadow 0.5s;
+}
+.preloader__dot.on {
+  background: var(--pre-red);
+  box-shadow: 0 0 14px 2px rgba(225, 29, 46, 0.6);
+}
+
+.preloader__tag {
+  margin: 0 0 clamp(26px, 5vmin, 40px);
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--pre-dim);
+}
+
+.preloader__row {
+  width: min(260px, 70vw);
+  margin: 0 auto 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+.preloader__status {
+  color: var(--pre-dim);
+}
+.preloader__percent {
+  color: #fff;
+}
+
+.preloader__track {
+  width: min(260px, 70vw);
+  margin: 0 auto;
+  height: 2px;
+  background: rgba(192, 192, 192, 0.16);
+  overflow: hidden;
+}
+.preloader__fill {
+  height: 100%;
+  width: 0;
+  background: var(--pre-red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader__glow {
+    animation: none;
+  }
+  .preloader,
+  .preloader.out {
+    transition: opacity 0.4s;
+  }
+  .preloader.out {
+    transform: none;
+  }
+}
