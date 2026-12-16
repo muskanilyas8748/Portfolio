@@ -326,9 +326,10 @@
   font-size: 1.35rem;
 }
 .timeline__company {
-  margin-top: 4px;
+  margin-top: 8px;
   font-family: var(--font-link);
   font-size: 0.82rem;
+  font-weight: 500;
   color: var(--red);
 }
 .timeline__period {
