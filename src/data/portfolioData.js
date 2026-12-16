@@ -152,20 +152,6 @@ export const projects = [
   {
     id: 1,
     type: "web",
-    title: "Glamouraé Luxe",
-    subtitle: "Cosmetics & Jewellery E-Commerce Store",
-    description:
-      "A full-stack online boutique built with PHP and MySQL. Customers can browse and filter products, compare them side by side, add items to a cart and place cash-on-delivery orders. Store owners manage products, stock and sales from a private admin dashboard.",
-    tech: ["PHP", "MySQL", "JavaScript", "Bootstrap 5", "HTML5", "CSS3"],
-    image: "/projects/glamourae-luxe.webp",
-    color: "#d9a85c", // glow colour, taken from the thumbnail
-    video: "/videos/glamourae-luxe.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
-  },
-  {
-    id: 2,
-    type: "web",
     title: "LuxuryStay",
     subtitle: "Hotel Management System",
     description:
@@ -174,6 +160,20 @@ export const projects = [
     image: "/projects/luxurystay.webp",
     color: "#c8475f", // glow colour, taken from the thumbnail
     video: "/videos/luxurystay.mp4",
+    github: "", // add your repo link
+    live: "", // add your live link
+  },
+  {
+    id: 2,
+    type: "web",
+    title: "Glamouraé Luxe",
+    subtitle: "Cosmetics & Jewellery E-Commerce Store",
+    description:
+      "A full-stack online boutique built with PHP and MySQL. Customers can browse and filter products, compare them side by side, add items to a cart and place cash-on-delivery orders. Store owners manage products, stock and sales from a private admin dashboard.",
+    tech: ["PHP", "MySQL", "JavaScript", "Bootstrap 5", "HTML5", "CSS3"],
+    image: "/projects/glamourae-luxe.webp",
+    color: "#d9a85c", // glow colour, taken from the thumbnail
+    video: "/videos/glamourae-luxe.mp4",
     github: "", // add your repo link
     live: "", // add your live link
   },
