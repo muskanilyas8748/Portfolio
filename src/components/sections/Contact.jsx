@@ -22,7 +22,13 @@ const cards = [
   {
     label: "Email",
     title: "Email me",
-    text: personal.email,
+    text: (
+      <>
+        Send me a message at
+        <br />
+        {personal.email}
+      </>
+    ),
     href: `mailto:${personal.email}`,
     mail: true,
     icon: <FaEnvelope aria-hidden="true" />,

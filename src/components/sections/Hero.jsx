@@ -17,16 +17,6 @@ const skills = [
   { name: "ASP.NET Core", icon: "dotnet" },
 ];
 
-// how I work: a short process strip (kept separate from the Skills section on purpose)
-const steps = [
-  { title: "Understand", text: "the problem first" },
-  { title: "Design", text: "structure, then style" },
-  { title: "Build", text: "readable code" },
-  { title: "Refine", text: "test, polish, repeat" },
-];
-
-
-
 export default function Hero() {
   // mouse parallax for the hero image
   const mx = useMotionValue(0);
@@ -75,15 +65,14 @@ export default function Hero() {
             </Button>
           </motion.div>
 
-          <motion.ol className="hero__steps" variants={fadeUp} aria-label="How I work">
-            {steps.map((st, i) => (
-              <li key={st.title}>
-                <em>{String(i + 1).padStart(2, "0")}</em>
-                <b>{st.title}</b>
-                <span>{st.text}</span>
-              </li>
-            ))}
-          </motion.ol>
+          <motion.p className="hero__ai" variants={fadeUp}>
+            <em>AI</em>
+            <span>
+              I use AI tools like <b>ChatGPT</b>, <b>Claude</b>, <b>Gemini</b> and <b>Lovable</b> as coding
+              partners to learn faster, debug smarter and speed up my work, while I keep learning and
+              understanding the code I build.
+            </span>
+          </motion.p>
         </motion.div>
 
         <motion.div

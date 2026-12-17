@@ -155,13 +155,11 @@ export const projects = [
     title: "LuxuryStay",
     subtitle: "Hotel Management System",
     description:
-      "A full-stack MERN hotel management platform with separate dashboards for Admin, Manager, Receptionist, Housekeeping, Maintenance and Guests. It covers room booking, check-in/out, billing and payments, housekeeping and maintenance workflows, staff duty rosters, promo codes and reports. AI features (Groq) add a guest concierge chatbot, review analysis and an Autopilot for task dispatch and dynamic pricing.",
-    tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT"],
+      "A full-stack MERN hotel management platform with role-based dashboards for Admin, Manager, Receptionist, Housekeeping and Guests. It handles room booking, billing, housekeeping tasks and reports, with an AI guest concierge chatbot.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     image: "/projects/luxurystay.webp",
-    color: "#c8475f", // glow colour, taken from the thumbnail
     video: "/videos/luxurystay.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
+
   },
   {
     id: 2,
@@ -169,13 +167,9 @@ export const projects = [
     title: "Glamouraé Luxe",
     subtitle: "Cosmetics & Jewellery E-Commerce Store",
     description:
-      "A full-stack online boutique built with PHP and MySQL. Customers can browse and filter products, compare them side by side, add items to a cart and place cash-on-delivery orders. Store owners manage products, stock and sales from a private admin dashboard.",
-    tech: ["PHP", "MySQL", "JavaScript", "Bootstrap 5", "HTML5", "CSS3"],
+      "A full-stack online boutique built with PHP and MySQL. Customers can browse, filter and compare products, add items to a cart and place cash-on-delivery orders, while owners manage stock and sales from an admin dashboard for store control.", tech: ["PHP", "MySQL", "JavaScript", "Bootstrap 5"],
     image: "/projects/glamourae-luxe.webp",
-    color: "#d9a85c", // glow colour, taken from the thumbnail
     video: "/videos/glamourae-luxe.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
   },
   {
     id: 3,
@@ -183,13 +177,9 @@ export const projects = [
     title: "CookBook",
     subtitle: "Recipe Discovery & Cooking Assistant App",
     description:
-      "A Flutter-based mobile recipe application built with Firebase. Users can explore and search a variety of recipes, browse food categories, view detailed cooking instructions and ingredients, and save their favourite meals. The app also features personalized user accounts, kitchen tips, and an interactive cooking timer to make everyday cooking easier and more enjoyable.",
-    tech: ["Flutter", "Dart", "Firebase Authentication", "Cloud Firestore"],
+      "A full-stack online boutique built with PHP and MySQL. Customers can browse, filter and compare products, add items to a cart and place cash-on-delivery orders, while owners manage stock and sales from an admin dashboard for store control.", tech: ["Flutter", "Dart", "Firebase Auth", "Cloud Firestore"],
     image: "/projects/cookbook.webp",
-    color: "#ff6a2b", // glow colour, taken from the thumbnail
     video: "/videos/cookbook.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
   },
   {
     id: 4,
@@ -197,13 +187,10 @@ export const projects = [
     title: "WeatherX",
     subtitle: "Real-Time Weather Forecast Application",
     description:
-      "A Flutter-based weather application that allows users to search for cities and view real-time weather conditions. It displays temperature, weather descriptions and animated weather visuals, along with detailed information about humidity, wind speed and atmospheric pressure. The app features a clean dark-themed interface with dynamic Lottie animations based on current weather conditions.",
-    tech: ["Flutter", "Dart", "OpenWeatherMap API"],
+      "A Flutter weather app provides live updates for any searched city. It displays temperature, humidity, wind speed and pressure, with animated Lottie visuals that adapt to weather conditions in a sleek dark-themed interface with ease daily.", tech: ["Flutter", "Dart", "OpenWeatherMap API", "Lottie"],
     image: "/projects/weatherx.webp",
-    color: "#ffc21a", // glow colour, taken from the thumbnail
     video: "/videos/weatherx.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
+
   },
   {
     id: 5,
@@ -211,13 +198,9 @@ export const projects = [
     title: "Newslify",
     subtitle: "Real-Time News & Headlines App",
     description:
-      "A Flutter-based news application powered by NewsAPI. Users can explore the latest headlines, browse news by category, filter articles from different news sources and view detailed stories. The app also features an interactive article reader with an integrated web view for accessing full news coverage.",
-    tech: ["Flutter", "Dart", "NewsAPI"],
+      "A Flutter news app powered by NewsAPI provides the latest headlines. Users can explore articles by category, filter news by source, read story summaries and open full reports in an integrated in-app webview for a smooth reading experience.", tech: ["Flutter", "Dart", "NewsAPI", "WebView"],
     image: "/projects/newslify.webp",
-    color: "#2f7bff", // glow colour, taken from the thumbnail
     video: "/videos/newslify.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
   },
   {
     id: 6,
@@ -225,13 +208,10 @@ export const projects = [
     title: "FocusTask",
     subtitle: "Personal Notes & Task Management App",
     description:
-      "A Flutter-based productivity app built with Firebase. Users can securely sign in with email or Google, create and manage personal notes, update or delete existing entries, and recover forgotten passwords. Each user's notes are stored privately in Cloud Firestore.",
-    tech: ["Flutter", "Dart", "Firebase Authentication", "Cloud Firestore", "Google Sign-In", "Provider"],
+      "A Flutter productivity app built with Firebase. Users sign in with email or Google, create, edit and delete personal notes and recover forgotten passwords, with every user's notes stored privately in Firestore for secure access by each app user.", tech: ["Flutter", "Dart", "Firebase Auth", "Cloud Firestore"],
     image: "/projects/focustask.webp",
-    color: "#9d4dff", // glow colour, taken from the thumbnail
     video: "/videos/focustask.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
+
   },
   {
     id: 7,
@@ -239,13 +219,10 @@ export const projects = [
     title: "PennyPal",
     subtitle: "Money Management App",
     description:
-      "A Flutter-based money management app for smarter money habits. Users can track expenses, plan budgets, grow their savings and keep improving how they spend.",
-    tech: ["Flutter", "Dart"],
+      "A Flutter money management app designed for smarter financial habits. Users can track daily expenses, plan monthly budgets, monitor spending patterns, manage savings goals and improve their financial decisions through a simple and organized mobile experience.", tech: ["Flutter", "Dart", "Firebase Auth", "Cloud Firestore"],
     image: "/projects/pennypal.webp",
-    color: "#c08a52", // glow colour, taken from the thumbnail
     video: "/videos/pennypal.mp4",
-    github: "", // add your repo link
-    live: "", // add your live link
+
   },
 ];
 
